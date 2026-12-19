@@ -22,7 +22,7 @@ runs:
     steps:
         # fetch reference assemblies repo
         - name: Clone repo
-          uses: actions/checkout@v4
+          uses: actions/checkout@v7
           with:
               repository: ${{inputs.repository}}
               ref: ${{inputs.ref}}
